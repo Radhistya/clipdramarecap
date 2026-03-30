@@ -1,0 +1,12 @@
+moviepy
+elevenlabs
+openai
+google-generativeai
+groq
+python-dotenv
+requests
+pillow
+tinytag
+edge-tts
+google-genai
+murf
